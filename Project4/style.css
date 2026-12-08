@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.shipping {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+
+.shipping p {
+  margin: 0;
+}
+
+
+.hero {
+  background-color: #5b3b2b;
+  min-height: 800px;
+  color: white;
+}
+
+
+header {
+  padding: 20px 40px;
+}
+
+
+.top-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+}
+
+
+.left-links {
+  display: flex;
+}
+
+
+.left-links a {
+  color: white;
+  margin-right: 25px;
+}
+
+
+.logo {
+  text-align: center;
+}
+
+
+.logo h1 {
+  font-size: 45px;
+  margin: 0;
+}
+
+
+.right-links {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+.right-links a {
+  color: white;
+  margin-left: 25px;
+}
+
+
+.navigation {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+}
+
+
+.menu {
+  display: flex;
+}
+
+
+.menu a {
+  color: white;
+  margin-right: 25px;
+}
+
+
+.search {
+  border: 1px solid white;
+  padding: 10px 25px;
+  margin-left: auto;
+}
+
+
+.search p {
+  margin: 0;
+}
+
+
+main {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding-top: 350px;
+}
+
+
+.hero-text {
+  width: 650px;
+}
+
+
+.hero-text h2 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+
+.button {
+  border: 1px solid white;
+  padding: 18px;
+  margin-top: 25px;
+}

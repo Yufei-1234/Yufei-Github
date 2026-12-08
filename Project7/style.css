@@ -1,0 +1,200 @@
+/* Page layout */
+body {
+  margin: 0;
+  padding: 44px 5vw 38px;
+  box-sizing: border-box;
+  height: 100vh;
+  background-color: white;
+  color: #141414;
+  font-family: Helvetica, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+h1 {
+  font-size: 3.15vw;
+  font-weight: bold;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+header p {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Four columns and two rows, without visible borders */
+main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 56px 0 28px;
+  align-items: center;
+  justify-items: center;
+}
+
+.tile {
+  width: 100%;
+  height: 82%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  font-family: Helvetica, Arial, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.tile:active {
+  transform: scale(1.07);
+}
+
+/* Loud and heavy */
+#boom {
+  background-image: url("shapes/boom.svg");
+  color: white;
+  font-family: "Arial Black", Impact, "DejaVu Sans", Arial, sans-serif;
+  width: 122%;
+  height: 100%;
+  padding-top: 5px;
+  font-size: min(4.6vw, 8vh);
+  font-weight: 900;
+  letter-spacing: 0.005em;
+}
+
+/* Quiet and small: no background */
+#shhh {
+  color: #141414;
+  font-family: Georgia, serif;
+  width: 85%;
+  font-size: min(2.45vw, 4.5vh);
+  font-style: italic;
+  letter-spacing: 0.18em;
+}
+
+/* Short and precise */
+#click {
+  background-image: url("shapes/click.svg");
+  color: white;
+  font-family: "Courier New", monospace;
+  width: 94%;
+  font-size: min(2.85vw, 4.9vh);
+  font-weight: bold;
+  letter-spacing: 0.015em;
+}
+
+/* Fast and vibrating */
+#bzzzz {
+  background-image: url("shapes/bzzzz.svg");
+  color: #fff385;
+  font-family: "Arial Narrow", "Liberation Sans Narrow", Impact, Arial, sans-serif;
+  font-size: min(4.0vw, 6.2vh);
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 0.015em;
+}
+
+/* Round and playful */
+#pop {
+  background-image: url("shapes/pop.svg");
+  color: #fff385;
+  font-family: "Arial Rounded MT Bold", "DejaVu Sans", Arial, sans-serif;
+  height: 90%;
+  padding-top: 6px;
+  font-size: min(4.3vw, 6.6vh);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+/* Light and clear: no background */
+#ding {
+  color: #ff0073;
+  font-family: Georgia, "Times New Roman", serif;
+  width: 90%;
+  font-size: min(4.1vw, 6.3vh);
+  font-style: italic;
+  letter-spacing: 0.01em;
+}
+
+/* Moving through the air */
+#whoosh {
+  background-image: url("shapes/whoosh.svg");
+  color: #141414;
+  font-family: Arial, sans-serif;
+  width: 106%;
+  padding-top: 10px;
+  font-size: min(3.1vw, 5.0vh);
+  font-weight: bold;
+  font-style: italic;
+  letter-spacing: -0.035em;
+}
+
+/* Two beats in one cloud */
+#tap {
+  background-image: url("shapes/tap.svg");
+  color: white;
+  width: 96%;
+  font-size: min(3.05vw, 4.7vh);
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  word-spacing: 0.12em;
+}
+
+footer {
+  font-size: 13px;
+}
+
+/* Two columns on narrow screens */
+@media (max-width: 750px) {
+  body {
+    height: auto;
+    padding: 24px;
+  }
+  header {
+    display: block;
+  }
+  h1 {
+    font-size: 7vw;
+    margin-bottom: 10px;
+  }
+  main {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 12px;
+    margin: 24px 0;
+  }
+  .tile {
+    height: auto;
+    aspect-ratio: 1.25;
+  }
+  #boom, #shhh, #click, #bzzzz, #pop, #ding, #whoosh, #tap {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+  #boom { font-size: 7.8vw; padding-top: 2px; }
+  #shhh { font-size: 4.8vw; }
+  #click { font-size: 4.9vw; }
+  #bzzzz { font-size: 7.0vw; }
+  #pop { font-size: 7.1vw; padding-top: 2px; }
+  #ding { font-size: 7.6vw; }
+  #whoosh { font-size: 5.5vw; padding-top: 4px; }
+  #tap { font-size: 5.2vw; }
+  footer { font-size: 11px; }
+}
